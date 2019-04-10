@@ -2,8 +2,8 @@
 
 ## Naming Conventions
 
-* field / variable / parameter: camel casing
-* namespace / class / function / constant: Pascal casing
+* Field / variable / parameter: camel casing
+* Namespace / class / function / constant: Pascal casing
 
 ## Formatting
 
