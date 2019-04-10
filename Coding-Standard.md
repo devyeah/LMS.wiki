@@ -9,6 +9,14 @@
 
 * 1 blank line in between functions
 
+## No duplicate codes
+* Refactor with reusables
+
+## Exception Handling
+* No exception suppressing
+* No exception re-throwing without stack trace
+* Log exception
+
 ## 
 
 # T-SQL
