@@ -34,8 +34,10 @@
 
 * new line and indentation for each clause, e.g.:
 
-> `SELECT Id, Name FROM dbo.Account
->      WHERE Type = 2`
+```
+SELECT Id, Name FROM dbo.Account
+    WHERE Type = 2
+```
 
 
 
