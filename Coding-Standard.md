@@ -17,7 +17,9 @@
 * No exception re-throwing without stack trace
 * Log exception
 
-## 
+## Magic values
+* No magic numbers / strings
+* Always use Enums & Constants
 
 # T-SQL
 
