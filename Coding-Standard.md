@@ -39,6 +39,12 @@ SELECT Id, Name FROM dbo.Account
     WHERE Type = 2
 ```
 
+## Data Type
+
+* Choose the most appropriate data type, e.g.:
+  * For more accurate date/time, use datetime2(7)
+  * For security / distribution / migration, may choose uniqueidentifier over int/bigint
+  * For handling / space usage, may use char(1) over nvarchar(n) if there is only 1 character
 
 
 # HTML/CSS/JavaScript
