@@ -4,6 +4,7 @@
 
 * Field / variable / parameter: camel casing
 * Namespace / class / function / constant: Pascal casing
+* No plural, should be all single except for functions / SP returning multiple records
 
 ## Formatting
 
@@ -49,6 +50,9 @@ SELECT Id, Name FROM dbo.Account
 ## Data Integrity
 * Enforce foreign key constraints
 * Enforce check constraints
+
+## Columns
+* Always specify all the columns that are required, either in SELECT or INSERT, DON'T USE *
 
 ## Index
 * Proper covered index should be in place for specific biz logic
