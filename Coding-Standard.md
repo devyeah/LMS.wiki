@@ -4,7 +4,6 @@
 
 * Field / variable / parameter: camel casing
 * Namespace / class / function / constant: Pascal casing
-* No plural, should be all single except for functions / SP returning multiple records
 
 ## Formatting
 
@@ -31,6 +30,7 @@
 * Variable: camel casing
 * Parameter: Pascal casing
 * Avoid using reserved words, like User (use Account instead)
+* No plural, should be all single except for functions / SP returning multiple records
 
 ## Formatting
 
