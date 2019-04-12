@@ -26,10 +26,11 @@
 
 ## Naming Conventions
 
-* objects (table): Pascal casing
-* objects (view/function/stored procedure): Hungarian notation + Pascal casing, like vw_ThisIsSomeView, udf_GetSomeValue, usp_ProcessSomeData
-* variable: camel casing
-* parameter: Pascal casing
+* Objects (table): Pascal casing
+* Objects (view/function/stored procedure): Hungarian notation + Pascal casing, like vw_ThisIsSomeView, udf_GetSomeValue, usp_ProcessSomeData
+* Variable: camel casing
+* Parameter: Pascal casing
+* Avoid using reserved words, like User (use Account instead)
 
 ## Formatting
 
