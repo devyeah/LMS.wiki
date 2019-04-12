@@ -46,6 +46,10 @@ SELECT Id, Name FROM dbo.Account
   * For security / distribution / migration, may choose uniqueidentifier over int/bigint
   * For handling / space usage, may use char(1) over nvarchar(n) if there is only 1 character
 
+## Index
+* Proper covered index should be in place for specific biz logic
+* Balance the number of specific indexes and general purpose indexes, it's double-edge sword
+
 
 # HTML/CSS/JavaScript
 
