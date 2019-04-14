@@ -51,6 +51,7 @@ SELECT Id, Name FROM dbo.Account
 ## Data Integrity
 * Enforce foreign key constraints
 * Enforce check constraints
+* Primary key uses surrogate key (uniqueidentifier preferred)
 
 ## Columns
 * Always specify all the columns that are required, either in SELECT or INSERT, DON'T USE *
