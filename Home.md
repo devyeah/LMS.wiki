@@ -5,3 +5,4 @@ Welcome to the LMS wiki!
 * [Coding Standards & Naming Conventions](Coding-Standard)
 * [Software Requirement Specification (SRS)](Software-Requirement-Specification-(SRS))
 * [Functional Specifications](Functional-Specifications)
+* [Solution Structure](Solution-Structure)
