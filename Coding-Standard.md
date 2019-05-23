@@ -27,6 +27,7 @@
 
 * Objects (table): Pascal casing
 * Objects (view/function/stored procedure): Hungarian notation + Pascal casing, like vw_ThisIsSomeView, udf_GetSomeValue, usp_ProcessSomeData
+* Objects (index): IX_TableName_KeyColumn1_KeyColumn2...
 * Variable: camel casing
 * Parameter: Pascal casing
 * Avoid using reserved words, like User (use Account instead)
